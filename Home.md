@@ -7,9 +7,9 @@ output: html_document
 
 
 
-## Assumptions of Solow Model
+## Assumptions of the Solow Model
 
-1. Constant return to scale
+1. The constant return to scale
 2. Perfect Competition
 * Perfect Competition and flexible prices are assumed so, full employment hold each moment in time. 
 3. Complete Information
@@ -22,16 +22,11 @@ output: html_document
 The Solow Model combines the neoclassical assumptions of perfect competition and flexible prices with a Keynesian Production Function. 
 # Savings are exogenous and proportional to current income. 
 
-$$\begin{align}
-&(S_t)= s*(Y_t)=(I_t)\\
-I_t &-> \textit{Investment}\\
-\end{align}$$
+<a href="https://www.codecogs.com/eqnedit.php?latex=&(S_t)=&space;s*(Y_t)=(I_t)\\&space;I_t&space;&->&space;\textit{Investment}\\" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&(S_t)=&space;s*(Y_t)=(I_t)\\&space;I_t&space;&->&space;\textit{Investment}\\" title="&(S_t)= s*(Y_t)=(I_t)\\ I_t &-> \textit{Investment}\\" /></a>
 
 * Depreciation of Capital is exogenous and constant over time.
 
-$$\begin{align}
-&(K^*_t)=\delta*(K_t)\\
-\end{align}$$
+<a href="https://www.codecogs.com/eqnedit.php?latex=&(K^*_t)=\delta*(K_t)\\" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&(K^*_t)=\delta*(K_t)\\" title="&(K^*_t)=\delta*(K_t)\\" /></a>
 
 
 ## Kaldor's Facts
@@ -72,9 +67,7 @@ Solow's model decomposed growth into 3 components:
 ## The Solow Residual
 By definition, the Solow residual measures the part of actual output growth that is not accounted for by factor accumulation. 
 
-$$\begin{align}
-& \frac{\dot Y}{Y}=\frac{\dot A}{A}+\beta\frac{\dot K}{K}+(1-\beta)\frac{\dot L}{L}\\
-\end{align}$$
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\dot&space;Y}{Y}=\frac{\dot&space;A}{A}&plus;\beta\frac{\dot&space;K}{K}&plus;(1-\beta)\frac{\dot&space;L}{L}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\dot&space;Y}{Y}=\frac{\dot&space;A}{A}&plus;\beta\frac{\dot&space;K}{K}&plus;(1-\beta)\frac{\dot&space;L}{L}" title="\frac{\dot Y}{Y}=\frac{\dot A}{A}+\beta\frac{\dot K}{K}+(1-\beta)\frac{\dot L}{L}" /></a>
 
 This residual captures much more than "technological progress" in a narrow sense (changes in the "efficiency" with which existing technology and inputs are combined): it also captures unmeasured changes in the quality of inputs (skill increments in the labor force, quality of land, climate) and statistical errors. 
 
