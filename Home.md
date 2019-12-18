@@ -85,16 +85,16 @@ How the initial level of capital affects growth rates?
 
 ## Stochastic Process
 
-Stochastic Process is a sequence of random variables $x_{1}, x_{2}, \dots, x_{n}$ and variables associated with its history 
-$H_t=\{x_{t}, x_{t-1},x_{t-2} \dots\}$
+Stochastic Process is a sequence of random variables <a href="https://www.codecogs.com/eqnedit.php?latex=$x_{1},&space;x_{2},&space;\dots,&space;x_{n}$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$x_{1},&space;x_{2},&space;\dots,&space;x_{n}$" title="$x_{1}, x_{2}, \dots, x_{n}$" /></a> and variables associated with its history 
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=$H_t=\{x_{t},&space;x_{t-1},x_{t-2}&space;\dots\}$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$H_t=\{x_{t},&space;x_{t-1},x_{t-2}&space;\dots\}$" title="$H_t=\{x_{t}, x_{t-1},x_{t-2} \dots\}$" /></a>
 ## Markov Process
 
 A Markov Process is a stochastic process with the property that
-$Pr(x_{t+1}/H_t)=Pr(x_{t+1}/x_{t})$
-where $Pr(x)$ is the probability distribution of "x"
+<a href="https://www.codecogs.com/eqnedit.php?latex=$Pr(x_{t&plus;1}/H_t)=Pr(x_{t&plus;1}/x_{t})$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$Pr(x_{t&plus;1}/H_t)=Pr(x_{t&plus;1}/x_{t})$" title="$Pr(x_{t+1}/H_t)=Pr(x_{t+1}/x_{t})$" /></a>
+where <a href="https://www.codecogs.com/eqnedit.php?latex=$Pr(x)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$Pr(x)$" title="$Pr(x)$" /></a> is the probability distribution of "x"
 
- In other words, once we know today's state, knowing history (previous to today) does not change our forecasts of future. 
+ In other words, once we know today's state, knowing history (previous to today) does not change our forecasts of the future. 
  
  * Markov Chain is a Markov Process with a countable State Space. 
  
@@ -102,36 +102,28 @@ where $Pr(x)$ is the probability distribution of "x"
 
 1. White Noise: A process that satisfies the following conditions 
    
-   $$\begin{align}
-   &E(\epsilon_{t})=0 \\
-   &E(\epsilon^2_{t})=\sigma^2_{\epsilon} \\
-   &E(\epsilon_{t},\epsilon_{s})=0 \\
-   \end{align}$$ 
+   <a href="https://www.codecogs.com/eqnedit.php?latex=&E(\epsilon_{t})=0&space;\\&space;&E(\epsilon^2_{t})=\sigma^2_{\epsilon}&space;\\&space;&E(\epsilon_{t},\epsilon_{s})=0&space;\\" target="_blank"><img src="https://latex.codecogs.com/gif.latex?&E(\epsilon_{t})=0&space;\\&space;&E(\epsilon^2_{t})=\sigma^2_{\epsilon}&space;\\&space;&E(\epsilon_{t},\epsilon_{s})=0&space;\\" title="&E(\epsilon_{t})=0 \\ &E(\epsilon^2_{t})=\sigma^2_{\epsilon} \\ &E(\epsilon_{t},\epsilon_{s})=0 \\" /></a>
   
 # Moving Average (MA) Process
 
-The Stochastic Process $X_t$ is a Moving Average Process of order K, if;
-$X_t=\mu+ \epsilon_{t}+\theta_1\epsilon_{t-1},\theta_{2}x_{t-2} \dots+\theta_{k}x_{t-k}\}$
+The Stochastic Process <a href="https://www.codecogs.com/eqnedit.php?latex=$X_t$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$X_t$" title="$X_t$" /></a> is a Moving Average Process of order K, if;
+<a href="https://www.codecogs.com/eqnedit.php?latex=$X_t=\mu&plus;&space;\epsilon_{t}&plus;\theta_1\epsilon_{t-1},\theta_{2}x_{t-2}&space;\dots&plus;\theta_{k}x_{t-k}\}$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$X_t=\mu&plus;&space;\epsilon_{t}&plus;\theta_1\epsilon_{t-1},\theta_{2}x_{t-2}&space;\dots&plus;\theta_{k}x_{t-k}\}$" title="$X_t=\mu+ \epsilon_{t}+\theta_1\epsilon_{t-1},\theta_{2}x_{t-2} \dots+\theta_{k}x_{t-k}\}$" /></a>
 
 # Autoregressive (AR) Process
 
-The stochastic process $X_t$ is an autoregressive Process of order k or an AR(k) Process if;
-$X_t=\epsilon_t+\sum_{i=1}^k{a_i}X_{t-i}$
-
+The stochastic process <a href="https://www.codecogs.com/eqnedit.php?latex=$X_t$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$X_t$" title="$X_t$" /></a> is an autoregressive Process of order k or an AR(k) Process if;
+<a href="https://www.codecogs.com/eqnedit.php?latex=$X_t=\epsilon_t&plus;\sum_{i=1}^k{a_i}X_{t-i}$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$X_t=\epsilon_t&plus;\sum_{i=1}^k{a_i}X_{t-i}$" title="$X_t=\epsilon_t+\sum_{i=1}^k{a_i}X_{t-i}$" /></a>
 # Stationarity 
 
 1. Stationary Stochastic Process:
 
-*A strictly stationary is where the joint distribution of $x_t$ and $x_s$ depends only on $(t-s)$.
+*A strictly stationary is where the joint distribution of <a href="https://www.codecogs.com/eqnedit.php?latex=$x_t$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$x_t$" title="$x_t$" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=$x_t$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$x_t$" title="$x_s$" /></a> depends only on <a href="https://www.codecogs.com/eqnedit.php?latex=$(t-s)$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$(t-s)$" title="$(t-s)$" /></a>.
 *Parameters such as mean and variance also do not change over time.
 
 2. Covariance Stationary Stochastic Process: 
 * Also defined as a weak stationary stochastic process which.
 
-$E(X_t)=E(X_s)=\mu$
-$Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma (t-s)$
-$Var(X_t)=\sigma(0)<\infty$
-
+<a href="https://www.codecogs.com/eqnedit.php?latex=$E(X_t)=E(X_s)=\mu$&space;$Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma&space;(t-s)$&space;$Var(X_t)=\sigma(0)<\infty$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$E(X_t)=E(X_s)=\mu$&space;$Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma&space;(t-s)$&space;$Var(X_t)=\sigma(0)<\infty$" title="$E(X_t)=E(X_s)=\mu$ $Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma (t-s)$ $Var(X_t)=\sigma(0)<\infty$" /></a>
 ## Characteristics of RA Model
 
 1. A unique equilibrium exists.
@@ -183,7 +175,7 @@ A model in which there are two or more distinct forecasts of the future each of 
 ## Social Welfare Function
 
 A social welfare funciton is a funciton
-$W(x)=\dot W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$ such that $\dot W$ is increasing in all of its arguments. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=$W(x)=\dot&space;W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$W(x)=\dot&space;W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" title="$W(x)=\dot W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" /></a> such that <a href="https://www.codecogs.com/eqnedit.php?latex=$\dot&space;W$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$\dot&space;W$" title="$\dot W$" /></a> is increasing in all of its arguments. 
 This function considers welfare for a given set of individual preferences or welfare rankings.
 
 ## Walrasian Equilibrium: 
