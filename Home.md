@@ -123,7 +123,7 @@ The stochastic process <a href="https://www.codecogs.com/eqnedit.php?latex=$X_t$
 2. Covariance Stationary Stochastic Process: 
 * Also defined as a weak stationary stochastic process which.
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=$E(X_t)=E(X_s)=\mu$&space;$Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma&space;(t-s)$&space;$Var(X_t)=\sigma(0)<\infty$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$E(X_t)=E(X_s)=\mu$&space;$Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma&space;(t-s)$&space;$Var(X_t)=\sigma(0)<\infty$" title="$E(X_t)=E(X_s)=\mu$ $Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma (t-s)$ $Var(X_t)=\sigma(0)<\infty$" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=$E(X_t)=E(X_s)=\mu$&space;$Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma(t-s)$&space;$\\Var(X_t)=\sigma(0)<\infty$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$E(X_t)=E(X_s)=\mu$&space;$Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma\\&space;(t-s)$&space;$Var(X_t)=\sigma(0)<\infty$" title="$E(X_t)=E(X_s)=\mu$ $Cov(X_t,X_s)=E[(X_t-u)(X_s-u)]=\sigma\\ (t-s)$ $Var(X_t)=\sigma(0)<\infty$" /></a>
 ## Characteristics of RA Model
 
 1. A unique equilibrium exists.
@@ -175,7 +175,7 @@ A model in which there are two or more distinct forecasts of the future each of 
 ## Social Welfare Function
 
 A social welfare funciton is a funciton
-<a href="https://www.codecogs.com/eqnedit.php?latex=$W(x)=\dot&space;W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$W(x)=\dot&space;W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" title="$W(x)=\dot W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" /></a> such that <a href="https://www.codecogs.com/eqnedit.php?latex=$\dot&space;W$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$\dot&space;W$" title="$\dot W$" /></a> is increasing in all of its arguments. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=$W(x)=\dot&space;W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$W(x)=\dot&space;W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" title="$W(x)=\dot_W(u_1(x),u_2(x),u_3(x)\dots,u_4(x))$" /></a> such that <a href="https://www.codecogs.com/eqnedit.php?latex=$\dot&space;W$" target="_blank"><img src="https://latex.codecogs.com/gif.latex?$\dot&space;W$" title="$\dot W$" /></a> is increasing in all of its arguments. 
 This function considers welfare for a given set of individual preferences or welfare rankings.
 
 ## Walrasian Equilibrium: 
